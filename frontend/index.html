@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learning Analytics</title>
+  <link rel="stylesheet" href="/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Learning Analytics</h1>
+    <p class="lead">Class dashboard · student drill-down</p>
+  </header>
+  <section class="controls">
+    <label>Student
+      <select id="studentSelect"></select>
+    </label>
+    <button id="refreshDash" type="button">Refresh class stats</button>
+  </section>
+  <section class="grid">
+    <div class="card">
+      <h2>Score history</h2>
+      <canvas id="lineChart" height="160"></canvas>
+    </div>
+    <div class="card">
+      <h2>Subject averages (class)</h2>
+      <canvas id="barChart" height="160"></canvas>
+    </div>
+    <div class="card wide">
+      <h2>Recommendations</h2>
+      <ul id="recs"></ul>
+    </div>
+    <div class="card wide">
+      <h2>Leaderboard</h2>
+      <table id="board">
+        <thead><tr><th>#</th><th>Student</th><th>Avg</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+  <script src="/dashboard.js" defer></script>
+</body>
+</html>
